@@ -10,6 +10,15 @@
 @@05-laporan.sql
 @@07-index.sql
 
--- TODO sesi 22: ringkasan jumlah baris tiap tabel ALP group, mis.
--- SELECT '<AWALAN>_<TABEL_1>' AS tabel, COUNT(*) AS jumlah FROM <awalan>_<tabel_1>
--- UNION ALL SELECT '<AWALAN>_<TABEL_2>', COUNT(*) FROM <awalan>_<tabel_2>;
+-- Ringkasan jumlah baris tiap tabel ALP group (termasuk data UJI dari 04-test-data.sql)
+SELECT 'MRC_APP_USERS' AS tabel, COUNT(*) AS jumlah FROM mrc_app_users
+UNION ALL SELECT 'MRC_MERCHANT_APPLICATIONS', COUNT(*) FROM mrc_merchant_applications
+UNION ALL SELECT 'MRC_APPLICATION_DOCUMENTS', COUNT(*) FROM mrc_application_documents
+UNION ALL SELECT 'MRC_APPLICATION_LOGS', COUNT(*) FROM mrc_application_logs
+UNION ALL SELECT 'MRC_MERCHANTS', COUNT(*) FROM mrc_merchants
+UNION ALL SELECT 'MRC_CATEGORIES', COUNT(*) FROM mrc_categories
+UNION ALL SELECT 'MRC_PRODUCTS', COUNT(*) FROM mrc_products
+UNION ALL SELECT 'MRC_ORDERS', COUNT(*) FROM mrc_orders
+UNION ALL SELECT 'MRC_ORDER_ITEMS', COUNT(*) FROM mrc_order_items
+UNION ALL SELECT 'MRC_PAYMENTS', COUNT(*) FROM mrc_payments
+UNION ALL SELECT 'MRC_STOCK_MOVEMENTS', COUNT(*) FROM mrc_stock_movements;
