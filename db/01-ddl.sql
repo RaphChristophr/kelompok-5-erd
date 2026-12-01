@@ -14,6 +14,7 @@ DROP VIEW IF EXISTS mrc_query_utama;
 DROP VIEW IF EXISTS mrc_cek_validasi;
 DROP VIEW IF EXISTS mrc_lap_tanpa_pasangan;
 DROP VIEW IF EXISTS mrc_lap_ringkasan;
+DROP VIEW IF EXISTS mrc_lap_produk_bulanan;
 
 DROP TABLE IF EXISTS mrc_stock_movements CASCADE CONSTRAINTS PURGE;
 DROP TABLE IF EXISTS mrc_payments CASCADE CONSTRAINTS PURGE;
